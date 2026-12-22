@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#30100"
+msgid "General"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Continue with the next season folder"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Also use plain alphabetical order if no episode number is found"
+msgstr ""
