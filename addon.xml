@@ -8,12 +8,13 @@
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">Up Next for videos played from the file view</summary>
         <summary lang="de_DE">Up Next für Videos aus der Dateiansicht</summary>
-        <description lang="en_GB">Finds the next episode by file name and passes it to Up Next. No library needed.</description>
-        <description lang="de_DE">Sucht die nächste Folge anhand der Dateinamen und meldet sie an Up Next. Keine Bibliothek nötig.</description>
+        <description lang="en_GB">Finds the next episode by file name and passes it to Up Next. No library needed.[CR][CR]This is a separate add-on maintained by SlrG, not part of Up Next. Please report problems with finding the next file here: https://github.com/SlrG/service.upnext.files/issues</description>
+        <description lang="de_DE">Sucht die nächste Folge anhand der Dateinamen und meldet sie an Up Next. Keine Bibliothek nötig.[CR][CR]Dies ist ein eigenständiges Addon, das von SlrG gepflegt wird, und kein Teil von Up Next. Probleme mit der Suche nach der nächsten Datei bitte hier melden: https://github.com/SlrG/service.upnext.files/issues</description>
         <platform>all</platform>
         <assets>
             <icon>resources/media/icon.png</icon>
         </assets>
         <license>GPL-3.0-or-later</license>
+        <source>https://github.com/SlrG/service.upnext.files</source>
     </extension>
 </addon>

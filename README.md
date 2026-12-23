@@ -4,6 +4,10 @@ Kodi-Addon: ergänzt [Up Next](https://github.com/im85288/service.upnext) um
 Videos, die aus der Dateiansicht gestartet werden und nicht in der Bibliothek
 sind. Up Next selbst bleibt unverändert und muss installiert sein.
 
+Dies ist ein eigenständiges Addon, das von SlrG gepflegt wird. Es ist kein Teil von
+Up Next. Probleme mit der Suche nach der nächsten Datei bitte
+[hier melden](https://github.com/SlrG/service.upnext.files/issues), nicht bei Up Next.
+
 Beim Start eines Videos wird die nächste Folge anhand der Dateinamen gesucht und
 über die Signal-Schnittstelle an Up Next gemeldet.
 
