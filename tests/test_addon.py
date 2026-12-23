@@ -12,8 +12,7 @@ for module in ('xbmc', 'xbmcaddon', 'xbmcgui', 'xbmcplugin', 'xbmcvfs'):
 sys.modules['xbmcvfs'].translatePath = lambda path: path
 sys.path.insert(0, ROOT)
 
-import service  # noqa: E402
-from resources.lib import finder  # noqa: E402
+from resources.lib import finder, service  # noqa: E402
 
 
 def tree(*paths):
