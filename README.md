@@ -23,3 +23,7 @@ Nicht unterstützt: Streams, ISO/DVD/Blu-ray-Strukturen, gestapelte Dateien.
 ## Tests
 
     python3 tests/test_addon.py
+
+## Lizenz
+
+GPL-3.0-or-later, siehe [LICENSE.txt](LICENSE.txt).

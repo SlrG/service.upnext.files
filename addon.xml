@@ -11,6 +11,6 @@
         <description lang="en_GB">Finds the next episode by file name and passes it to Up Next. No library needed.</description>
         <description lang="de_DE">Sucht die nächste Folge anhand der Dateinamen und meldet sie an Up Next. Keine Bibliothek nötig.</description>
         <platform>all</platform>
-        <license>MIT</license>
+        <license>GPL-3.0-or-later</license>
     </extension>
 </addon>
